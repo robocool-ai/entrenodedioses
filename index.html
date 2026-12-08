@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#ENTRENODEDIOSES · Entrenamiento Personal en Barcelona</title>
+<meta name="description" content="Entrenamiento personal en un estudio 100 % privado en el Eixample de Barcelona (C/ de Balmes, 139). Plan a tu medida desde 38 € la sesión.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="#ENTRENODEDIOSES">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="#ENTRENODEDIOSES · Entrenamiento Personal en Barcelona">
+<meta property="og:description" content="Entrenamiento personal en un estudio 100 % privado en Barcelona. Sin masificaciones, plan a tu medida.">
+<meta property="og:image" content="images/estudio-panoramica.jpg">
+<meta name="theme-color" content="#f4f4ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e271d'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-style='italic' font-size='32' fill='%23d4b56a'%3EED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --ink: #f4f4ef;
+  --surface: #ffffff;
+  --line: #d6d9d0;
+  --text: #182017;
+  --forest: #1e271d;
+  --forest-line: #344133;
+  --muted: #4b5449;
+  --accent: #365031;
+  --accent-hover: #293e25;
+  --accent-ink: #ffffff;
+  --accent-text: #2f482b;
+  --accent-big: #3a5735;
+  --gold: #d4b56a;
+  --gold-hover: #e2c883;
+  --gold-soft: rgba(198, 165, 88, .38);
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font: 400 17px/1.6 var(--body);
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+section { padding: 72px 0; border-top: 1px solid var(--line); }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  line-height: .95;
+  margin: 0;
+  text-wrap: balance;
+  text-transform: uppercase;
+}
+h1, h2 { font-style: italic; font-weight: 800; }
+h2 { font-size: clamp(2.4rem, 5.2vw, 4.1rem); max-width: 22ch; }
+p { margin: 0; max-width: 62ch; }
+
+.eyebrow {
+  font: 600 .74rem/1.2 var(--body);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.lead { color: var(--muted); font-size: 1.06rem; margin-top: 18px; }
+.hl {
+  background: linear-gradient(transparent 55%, var(--gold-soft) 55%);
+  color: var(--text);
+  font-weight: 600;
+  padding: 0 2px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 26px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 600 1rem/1 var(--body);
+  text-decoration: none;
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease, color .16s ease, border-color .16s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  box-shadow: 0 10px 22px rgba(54, 80, 49, .28);
+}
+.btn:active { transform: translateY(0); box-shadow: none; }
+.btn.ghost {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--text);
+}
+.btn.ghost:hover {
+  background: var(--forest);
+  color: #fff;
+  border-color: var(--forest);
+  box-shadow: 0 10px 22px rgba(30, 39, 29, .2);
+}
+.btn.gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--forest);
+}
+.btn.gold:hover {
+  background: var(--gold-hover);
+  border-color: var(--gold-hover);
+  box-shadow: 0 10px 22px rgba(212, 181, 106, .3);
+}
+.cta-row {
+  margin-top: 34px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+/* ============ HEADER ============ */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(244, 244, 239, .94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 64px;
+}
+.brand {
+  font: italic 800 1.55rem/1 var(--display);
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand span { color: var(--accent-big); }
+
+nav { display: flex; align-items: center; gap: 22px; }
+nav a.link {
+  font-size: .92rem;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+nav a.link:hover { color: var(--text); }
+nav a.ico {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 2px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: border-color .16s, background-color .16s, color .16s;
+}
+nav a.ico:hover { background: var(--forest); border-color: var(--forest); color: #fff; }
+header .btn {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: .9rem;
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+}
+header .btn:hover { background: var(--accent); border-color: var(--accent); box-shadow: 0 8px 18px rgba(30, 39, 29, .22); }
+
+.burger {
+  display: none;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid var(--text);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.burger span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--text);
+  transition: transform .18s, opacity .18s;
+}
+.burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.mnav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: var(--ink);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 18px 30px rgba(30, 39, 29, .14);
+  padding: 4px 20px 18px;
+  display: flex;
+  flex-direction: column;
+}
+.mnav[hidden] { display: none; }
+.mnav a {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  font: 700 1.45rem/1 var(--display);
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text);
+}
+.mnav a.mwa {
+  margin-top: 14px;
+  border-bottom: 0;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 600 .95rem/1 var(--body);
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+@media (max-width: 920px) {
+  nav a.link, nav a.ico { display: none; }
+  .burger { display: inline-flex; }
+  nav { gap: 10px; }
+}
+@media (min-width: 921px) {
+  .mnav { display: none; }
+}
+
+/* ============ HERO ============ */
+.hero { border-top: 0; padding: 52px 0 0; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  gap: 44px;
+  align-items: center;
+}
+.hero h1 {
+  font-size: clamp(2.7rem, 5.4vw, 4.7rem);
+  line-height: .94;
+  margin-top: 14px;
+}
+.hero h1 span { color: var(--accent-big); display: block; }
+.hero .lead { font-size: 1.12rem; }
+.hero .lead strong { color: var(--accent-text); font-weight: 600; }
+.hero-note {
+  margin-top: 16px;
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 500px;
+  background: var(--forest);
+  clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
+  overflow: hidden;
+  border-radius: 4px;
+}
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-badge {
+  position: absolute;
+  left: 36px;
+  right: 20px;
+  bottom: 20px;
+  background: rgba(30, 39, 29, .9);
+  backdrop-filter: blur(6px);
+  color: #f4f4ef;
+  padding: 14px 18px;
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+}
+.hero-badge b {
+  font: italic 800 1.25rem/1 var(--display);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.hero-badge span { font-size: .86rem; color: #dcded6; }
+
+.band { background: var(--forest); color: #f4f4ef; margin-top: 60px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); }
+.facts div {
+  padding: 28px 20px 30px;
+  border-right: 1px solid var(--forest-line);
+}
+.facts div:first-child { padding-left: 0; }
+.facts div:last-child { border-right: 0; padding-right: 0; }
+.facts b {
+  display: block;
+  font: italic 800 2.9rem/1 var(--display);
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.facts span {
+  display: block;
+  color: #d7dad2;
+  font-size: .95rem;
+  margin-top: 6px;
+}
+
+@media (max-width: 860px) {
+  .hero { padding-top: 32px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-visual { clip-path: none; min-height: 360px; border-radius: 14px; }
+  .hero-visual img { min-height: 360px; max-height: 440px; }
+  .hero-badge { left: 14px; right: 14px; bottom: 14px; }
+  .facts { grid-template-columns: 1fr 1fr; column-gap: 18px; }
+  .facts div { border-right: 0; border-bottom: 1px solid var(--forest-line); padding: 18px 0; }
+  .facts div:nth-last-child(-n+2) { border-bottom: 0; }
+  .facts b { font-size: 2.2rem; }
+}
+
+/* ============ SPLIT / ENTRENAMIENTO ============ */
+.split { display: grid; grid-template-columns: .92fr 1.08fr; gap: 56px; align-items: start; }
+.motto {
+  margin-top: 22px;
+  padding-left: 16px;
+  border-left: 3px solid var(--gold);
+  font-style: italic;
+  color: var(--text);
+  font-weight: 500;
+}
+.rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.rows li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.rows .ic {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.rows b { display: block; font-weight: 600; color: var(--text); margin-bottom: 3px; }
+.rows span { display: block; color: var(--muted); font-size: .96rem; }
+
+@media (max-width: 860px) {
+  .split { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* ============ TARIFAS ============ */
+.plans {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.plan {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+}
+.plan.star {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #f4f4ef;
+}
+.plan.star .for, .plan.star .per, .plan.star .price small { color: #d8e0d4; }
+.plan.star ul { border-top-color: rgba(255, 255, 255, .22); }
+.plan.star li::before { background: var(--gold); }
+.plan.star .tag { background: var(--gold); color: var(--forest); }
+.plan.star .btn { background: var(--gold); border-color: var(--gold); color: var(--forest); }
+.plan.star .btn:hover { background: var(--gold-hover); border-color: var(--gold-hover); box-shadow: 0 10px 22px rgba(20, 28, 19, .28); }
+.plan.pick { border: 2px solid var(--forest); }
+
+.tag {
+  position: absolute;
+  top: -11px;
+  left: 22px;
+  background: var(--forest);
+  color: #fff;
+  font: 600 .68rem/1 var(--body);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 5px 9px;
+}
+.plan h3 { font-size: 1.65rem; font-weight: 700; }
+.plan .for { color: var(--muted); font-size: .94rem; margin-top: -6px; }
+.price {
+  font: italic 800 3.2rem/1 var(--display);
+  font-variant-numeric: tabular-nums;
+}
+.price small {
+  display: block;
+  margin-top: 6px;
+  font: 600 .92rem/1 var(--body);
+  color: var(--muted);
+}
+.per {
+  color: var(--muted);
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  margin-top: 4px;
+}
+.plan ul {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: .94rem;
+  flex: 1;
+}
+.plan li { padding-left: 16px; position: relative; }
+.plan li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .7em;
+  width: 8px;
+  height: 1.5px;
+  background: var(--accent);
+}
+.plan .btn { width: 100%; min-height: 46px; font-size: .94rem; padding: 0 12px; }
+
+.extra {
+  margin-top: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+}
+.extra h3 { font-size: 1.35rem; font-weight: 700; }
+.extra p { font-size: .93rem; color: var(--muted); margin-top: 4px; }
+.extra a {
+  font-weight: 600;
+  font-size: .92rem;
+  color: var(--accent-text);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.plan-note { margin-top: 20px; color: var(--muted); font-size: .94rem; max-width: none; }
+
+@media (max-width: 1000px) {
+  .plans { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
+}
+@media (max-width: 680px) {
+  .plans { grid-template-columns: 1fr; }
+}
+
+/* ============ GALERÍA ============ */
+.gallery {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.gallery button {
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--forest);
+  cursor: zoom-in;
+  aspect-ratio: 4 / 3;
+  position: relative;
+}
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.gallery button:hover img { transform: scale(1.04); }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(24, 32, 23, .93);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  cursor: zoom-out;
+}
+.lightbox[hidden] { display: none; }
+.lightbox img {
+  max-width: min(1000px, 94vw);
+  max-height: 88vh;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.lightbox .close {
+  position: fixed;
+  top: 18px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, .4);
+  background: rgba(30, 39, 29, .8);
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+}
+
+/* ============ EQUIPO ============ */
+.team {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.member {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--forest);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.member.lead-coach { border-top-color: var(--accent); }
+.member .role {
+  font: 600 .74rem/1.2 var(--body);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.member h3 { font-size: 2rem; font-weight: 800; font-style: italic; }
+.member p { color: var(--muted); font-size: .96rem; }
+.member .spec {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: .88rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+@media (max-width: 780px) {
+  .team { grid-template-columns: 1fr; }
+}
+
+/* ============ OPINIONES ============ */
+.reviews {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.review {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.review p { font-size: .96rem; color: var(--text); }
+.review footer {
+  padding: 0;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: .88rem;
+  color: var(--muted);
+}
+.review b { color: var(--text); font-weight: 600; }
+.stars { color: #b58f3d; letter-spacing: 2px; font-size: .9rem; }
+
+@media (max-width: 860px) {
+  .reviews {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 6px;
+  }
+  .review { flex: 0 0 84%; scroll-snap-align: start; }
+}
+
+/* ============ CONTACTO / BANDA FINAL ============ */
+.contact {
+  background: var(--forest);
+  color: #f4f4ef;
+  border-top: 0;
+}
+.contact .eyebrow { color: var(--gold); }
+.contact .lead { color: #d1d5cb; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: stretch;
+}
+.contact-actions {
+  margin-top: 28px;
+  border-top: 1px solid var(--forest-line);
+}
+.contact-item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--forest-line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+.contact-item b { display: block; font-size: 1.05rem; color: #fff; }
+.contact-item span { display: block; font-size: .92rem; color: #b8bfb2; }
+.contact-item .btn { min-height: 46px; padding: 0 20px; font-size: .94rem; }
+
+.address {
+  margin-top: 22px;
+  font-size: .95rem;
+  color: #d1d5cb;
+}
+.address a { color: var(--gold); text-underline-offset: 3px; font-weight: 600; }
+
+.map-box {
+  min-height: 360px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--forest-line);
+  background: #273225;
+}
+.map-box iframe { width: 100%; height: 100%; min-height: 360px; border: 0; display: block; }
+
+@media (max-width: 860px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* ============ FOOTER ============ */
+footer.site-footer {
+  padding: 36px 0;
+  color: var(--muted);
+  font-size: .9rem;
+}
+footer.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer.site-footer details { max-width: 560px; }
+footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 600; }
+.legal { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; font-size: .86rem; }
+.legal b { color: var(--text); }
+
+@media (max-width: 700px) {
+  section { padding: 52px 0; }
+  .band { margin-top: 40px; }
+  .hero .cta-row .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">#ENTRENO<span>DEDIOSES</span></a>
+    <nav>
+      <a class="link" href="#entrenamiento">Entrenamiento</a>
+      <a class="link" href="#tarifas">Tarifas</a>
+      <a class="link" href="#estudio">El estudio</a>
+      <a class="link" href="#equipo">Equipo</a>
+      <a class="ico" href="https://wa.me/34624516458" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5A8.5 8.5 0 1 1 21 11.5z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a class="btn" href="#contacto">Reservar</a>
+      <button type="button" class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+  <div class="mnav" id="mnav" hidden>
+    <a href="#entrenamiento">Entrenamiento</a>
+    <a href="#tarifas">Tarifas</a>
+    <a href="#estudio">El estudio</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#contacto">Ubicación y reserva</a>
+    <a class="mwa" href="https://wa.me/34624516458" target="_blank" rel="noopener">Escribir por WhatsApp · +34 624 516 458</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Barcelona · Eixample · Estudio privado</div>
+        <h1>Entrenamiento personal <span>en un espacio 100 % privado.</span></h1>
+        <p class="lead">Sin clases colectivas ni distracciones: solo tú, tu entrenador y un plan hecho a medida de tus objetivos, tu nivel y tu cuerpo. <strong>Desde 38 € la sesión.</strong></p>
+        <div class="cta-row">
+          <a class="btn" href="https://wa.me/34624516458" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn ghost" href="#tarifas">Ver tarifas</a>
+        </div>
+        <p class="hero-note">C/ de Balmes, 139, 1°2° · 08008 Barcelona · Agua y toalla incluidas.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="images/estudio-panoramica.jpg" alt="Estudio privado #ENTRENODEDIOSES en Barcelona" width="768" height="1024">
+        <div class="hero-badge">
+          <b>100 % privado</b>
+          <span>Solo con cita previa · Eixample</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <div class="facts">
+        <div><b>+17 años</b><span>de experiencia en entrenamiento personal</span></div>
+        <div><b>100 % privado</b><span>sin masificaciones ni clases colectivas</span></div>
+        <div><b>A tu medida</b><span>plan adaptado a tu nivel y tus objetivos</span></div>
+        <div><b>Desde 38 €</b><span>la sesión en abono mensual · Agua y toalla</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. ENTRENAMIENTO PERSONAL ============ -->
+<section id="entrenamiento">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Entrenamiento personal</div>
+      <h2 style="margin-top:14px">Tu cuerpo. Tu objetivo. Tu espacio.</h2>
+      <p class="lead">Cada sesión está diseñada para ti. Trabajamos en un estudio privado en el centro de Barcelona donde <mark class="hl">el foco está puesto al 100 % en tu progresión</mark>, sin esperas ni ruido.</p>
+      <p class="motto">«Dios no es un género, es un nivel.»</p>
+    </div>
+    <div>
+      <ul class="rows">
+        <li>
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M7 7v10M17 7v10"/></svg>
+          </span>
+          <div>
+            <b>Fuerza e hipertrofia</b>
+            <span>Desarrolla masa muscular y fuerza máxima con programas progresivos y técnica cuidada.</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4-2 6-2 10a4 4 0 0 0 8 0c0-3-2-5-2-7-1 2-3 2-4-3z"/><path d="M8.5 14.5A3.5 3.5 0 0 0 12 18"/></svg>
+          </span>
+          <div>
+            <b>Pérdida de peso y recomposición corporal</b>
+            <span>Pierde grasa y gana tono muscular de forma sostenible, con pautas nutricionales adaptadas.</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </span>
+          <div>
+            <b>Rehabilitación muscular, postura y movilidad</b>
+            <span>Recupera fuerza tras una lesión o cirugía, corrige desequilibrios posturales y alivia tensiones.</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+          </span>
+          <div>
+            <b>Preparación deportiva y entrenamiento funcional</b>
+            <span>Mejora tu rendimiento en tu deporte y en tu día a día previniendo lesiones.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. TARIFAS ============ -->
+<section id="tarifas">
+  <div class="wrap">
+    <div class="eyebrow">Tarifas</div>
+    <h2 style="margin-top:14px">Precios claros, horario bloqueado.</h2>
+    <p class="lead">El abono mensual te asegura tu hora fija cada semana. Cuantas más sesiones entrenes, mejor precio por hora.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <h3>Esencial</h3>
+        <p class="for">1 sesión por semana.</p>
+        <div>
+          <div class="price">200 € <small>al mes</small></div>
+          <div class="per">46 € la hora</div>
+        </div>
+        <ul>
+          <li>4 sesiones privadas al mes</li>
+          <li>Horario semanal bloqueado</li>
+          <li>Plan adaptado a tus objetivos</li>
+          <li>Agua y toalla incluidas</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/34624516458?text=Hola%2C%20me%20interesa%20la%20f%C3%B3rmula%20Esencial%20(1%20sesi%C3%B3n%2Fsemana)." target="_blank" rel="noopener">Elegir Esencial</a>
+      </div>
+
+      <div class="plan star">
+        <span class="tag">Más elegida</span>
+        <h3>Progreso</h3>
+        <p class="for">2 sesiones por semana.</p>
+        <div>
+          <div class="price">350 € <small>al mes</small></div>
+          <div class="per">40 € la hora</div>
+        </div>
+        <ul>
+          <li>8 sesiones privadas al mes</li>
+          <li>Horario semanal bloqueado</li>
+          <li>Seguimiento continuo</li>
+          <li>Pautas nutricionales adaptadas</li>
+          <li>Agua y toalla incluidas</li>
+        </ul>
+        <a class="btn" href="https://wa.me/34624516458?text=Hola%2C%20me%20interesa%20la%20f%C3%B3rmula%20Progreso%20(2%20sesiones%2Fsemana)." target="_blank" rel="noopener">Elegir Progreso</a>
+      </div>
+
+      <div class="plan pick">
+        <span class="tag">Mejor precio/hora</span>
+        <h3>Transformación</h3>
+        <p class="for">3 sesiones por semana.</p>
+        <div>
+          <div class="price">500 € <small>al mes</small></div>
+          <div class="per">38 € la hora</div>
+        </div>
+        <ul>
+          <li>12 sesiones privadas al mes</li>
+          <li>Horario semanal bloqueado</li>
+          <li>Máxima velocidad de progreso</li>
+          <li>Pautas nutricionales adaptadas</li>
+          <li>Agua y toalla incluidas</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/34624516458?text=Hola%2C%20me%20interesa%20la%20f%C3%B3rmula%20Transformaci%C3%B3n%20(3%20sesiones%2Fsemana)." target="_blank" rel="noopener">Elegir Transformación</a>
+      </div>
+
+      <div class="plan">
+        <h3>Bono 10</h3>
+        <p class="for">Sin compromiso mensual.</p>
+        <div>
+          <div class="price">500 € <small>10 sesiones</small></div>
+          <div class="per">50 € la hora</div>
+        </div>
+        <ul>
+          <li>Flexibilidad total de agenda</li>
+          <li>Ideal para empezar o viajar</li>
+          <li>Plan individual a tu medida</li>
+          <li>Agua y toalla incluidas</li>
+        </ul>
+        <a class="btn ghost" href="https://wa.me/34624516458?text=Hola%2C%20me%20interesa%20el%20Bono%20de%2010%20sesiones." target="_blank" rel="noopener">Pedir Bono 10</a>
+      </div>
+    </div>
+
+    <div class="extra">
+      <div>
+        <h3>Plan Élite · 4+ sesiones / semana</h3>
+        <p>Tarifa personalizada para preparación intensiva o deportistas.</p>
+      </div>
+      <a href="https://wa.me/34624516458?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Plan%20%C3%89lite%20(4%2B%20sesiones)." target="_blank" rel="noopener">Consultar por WhatsApp →</a>
+    </div>
+
+    <p class="plan-note"><strong style="color:var(--text)">Agua y toalla incluidas en todas las sesiones.</strong> ¿Dudas sobre qué fórmula elegir? Escríbenos por WhatsApp al <a href="https://wa.me/34624516458" target="_blank" rel="noopener" style="color:var(--accent-text);font-weight:600">+34 624 516 458</a>.</p>
+  </div>
+</section>
+
+<!-- ============ 4. EL ESTUDIO ============ -->
+<section id="estudio">
+  <div class="wrap">
+    <div class="eyebrow">El estudio</div>
+    <h2 style="margin-top:14px">Un espacio privado en el corazón del Eixample.</h2>
+    <p class="lead">Equipamiento completo de fuerza y entrenamiento funcional en un entorno tranquilo, luminoso y cuidado al detalle. Haz clic en cualquier foto para ampliarla.</p>
+    <div class="gallery" id="gallery">
+      <button type="button" data-full="images/estudio-panoramica.jpg" aria-label="Ampliar vista panorámica del estudio">
+        <img src="images/estudio-panoramica.jpg" alt="Vista panorámica del estudio privado">
+      </button>
+      <button type="button" data-full="images/galeria-7.jpg" aria-label="Ampliar sala principal con multiestación">
+        <img src="images/galeria-7.jpg" alt="Sala principal con multiestación">
+      </button>
+      <button type="button" data-full="images/galeria-4.jpg" aria-label="Ampliar espacio de entrenamiento con espejos">
+        <img src="images/galeria-4.jpg" alt="Espacio de entrenamiento con espejos">
+      </button>
+      <button type="button" data-full="images/galeria-5.jpg" aria-label="Ampliar máquina Smith y equipamiento">
+        <img src="images/galeria-5.jpg" alt="Máquina Smith y equipamiento">
+      </button>
+      <button type="button" data-full="images/galeria-2.jpg" aria-label="Ampliar zona de mancuernas y banco">
+        <img src="images/galeria-2.jpg" alt="Zona de mancuernas y banco">
+      </button>
+      <button type="button" data-full="images/galeria-8.jpg" aria-label="Ampliar zona de espera y recepción">
+        <img src="images/galeria-8.jpg" alt="Zona de espera y recepción">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. EQUIPO ============ -->
+<section id="equipo">
+  <div class="wrap">
+    <div class="eyebrow">Nuestro equipo</div>
+    <h2 style="margin-top:14px">Acompañamiento cercano y orientado a resultados.</h2>
+    <p class="lead">Dos entrenadores dedicados a adaptar cada sesión a tu físico, tu agenda y tu evolución.</p>
+    <div class="team">
+      <article class="member lead-coach">
+        <span class="role">Entrenador personal · Fundador</span>
+        <h3>Zeus</h3>
+        <p>Más de 17 años de experiencia en algunos de los clubes deportivos más reconocidos antes de fundar, hace seis años, su propia sala de entrenamiento personal.</p>
+        <p>Un enfoque integral, técnico y exigente donde la salud, el rendimiento y la constancia son la prioridad.</p>
+        <div class="spec">Musculación e hipertrofia · Pérdida de peso · Recomposición · Readaptación funcional</div>
+      </article>
+      <article class="member">
+        <span class="role">Entrenadora personal</span>
+        <h3>Entrenamiento femenino</h3>
+        <p>Especialista en entrenamiento personal femenino, tonificación, pérdida de peso y corrección postural.</p>
+        <p>Acompaña a cada clienta con un enfoque personalizado, motivador y adaptado a sus objetivos y su ritmo.</p>
+        <div class="spec">Entrenamiento femenino · Tonificación · Pérdida de peso · Corrección postural</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. OPINIONES ============ -->
+<section id="opiniones">
+  <div class="wrap">
+    <div class="eyebrow">Opiniones</div>
+    <h2 style="margin-top:14px">Resultados reales, personas reales.</h2>
+    <div class="reviews">
+      <article class="review">
+        <p>«Llevo 8 meses entrenando con Zeus y los resultados hablan por sí solos. He ganado fuerza, perdido grasa y sobre todo me siento mejor que nunca. El trato es 100 % personalizado.»</p>
+        <footer><b>Tom</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Nunca había entrenado en un sitio así. Privado, sin distracciones, con un plan hecho a medida. Desde que empecé aquí mi rendimiento deportivo ha mejorado muchísimo.»</p>
+        <footer><b>Filippo</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Entreno con la entrenadora desde hace 6 meses y estoy encantada. Me ha ayudado a corregir mi postura, ganar fuerza y sentirme mucho más segura en cada ejercicio.»</p>
+        <footer><b>Laura</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Después de probar muchos gimnasios, por fin encontré un lugar donde de verdad te escuchan. El seguimiento es constante y los resultados se notan desde el primer mes.»</p>
+        <footer><b>Miguel</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Me encanta entrenar aquí. La entrenadora entiende perfectamente lo que necesito y cada sesión es diferente. He notado un cambio brutal en mi tono muscular y mi postura.»</p>
+        <footer><b>Danae</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Buscaba una entrenadora que entendiera mis objetivos como mujer y la encontré aquí. Cada sesión está pensada para mí, me motiva sin presionar y los resultados son visibles.»</p>
+        <footer><b>Sandra</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. CONTACTO Y UBICACIÓN ============ -->
+<section id="contacto" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Empieza hoy</div>
+      <h2 style="margin-top:14px">Reserva tu primera sesión.</h2>
+      <p class="lead">Escríbenos directamente por WhatsApp para contarnos tu objetivo, ver horarios disponibles y empezar a entrenar en el estudio.</p>
+
+      <div class="contact-actions">
+        <div class="contact-item">
+          <div>
+            <b>WhatsApp directo</b>
+            <span>+34 624 516 458 · Respuesta rápida</span>
+          </div>
+          <a class="btn gold" href="https://wa.me/34624516458" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <p class="address">
+        <strong style="color:#fff">Dirección:</strong> C/ de Balmes, 139, 1°2°, 08008 Barcelona ·
+        <a href="https://www.google.com/maps/search/Carrer+de+Balmes+139+Barcelona+08008" target="_blank" rel="noopener">Cómo llegar →</a>
+      </p>
+    </div>
+
+    <div class="map-box">
+      <iframe
+        src="https://maps.google.com/maps?q=Carrer+de+Balmes+139,+08008+Barcelona&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación #ENTRENODEDIOSES Barcelona">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="brand" style="color:var(--text)">#ENTRENO<span>DEDIOSES</span></div>
+      <p style="margin-top:8px">Dios no es un género, es un nivel.</p>
+      <p style="margin-top:4px">Entrenamiento personal · C/ de Balmes, 139, 1°2°, 08008 Barcelona.</p>
+      <p style="margin-top:4px">WhatsApp: <a href="https://wa.me/34624516458" target="_blank" rel="noopener" style="color:var(--accent-text);font-weight:600">+34 624 516 458</a></p>
+    </div>
+    <details>
+      <summary>Aviso legal y privacidad</summary>
+      <div class="legal">
+        <p><b>Titular:</b> #ENTRENODEDIOSES · C/ de Balmes, 139, 1°2°, 08008 Barcelona, España.</p>
+        <p><b>Privacidad:</b> Esta web no utiliza formularios ni cookies de seguimiento. El contacto por WhatsApp se rige por su propia política de privacidad.</p>
+        <p><b>Tarifas:</b> Todos los precios están expresados en euros.</p>
+        <p>© 2026 #ENTRENODEDIOSES. Todos los derechos reservados.</p>
+      </div>
+    </details>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button type="button" class="close" id="lb-close" aria-label="Cerrar">×</button>
+  <img id="lb-img" src="" alt="">
+</div>
+
+<script>
+(function () {
+  var burger = document.getElementById("burger");
+  var mnav = document.getElementById("mnav");
+  if (burger && mnav) {
+    function setMenu(open) {
+      mnav.hidden = !open;
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      burger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    }
+    burger.addEventListener("click", function () { setMenu(mnav.hidden); });
+    mnav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+  }
+
+  var gallery = document.getElementById("gallery");
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lb-img");
+  var lbClose = document.getElementById("lb-close");
+  if (gallery && lb && lbImg) {
+    function closeLb() { lb.hidden = true; lbImg.src = ""; }
+    gallery.addEventListener("click", function (e) {
+      var btn = e.target.closest("button[data-full]");
+      if (!btn) return;
+      lbImg.src = btn.getAttribute("data-full");
+      lbImg.alt = btn.querySelector("img") ? btn.querySelector("img").alt : "";
+      lb.hidden = false;
+    });
+    lb.addEventListener("click", closeLb);
+    if (lbClose) lbClose.addEventListener("click", closeLb);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+  }
+})();
+</script>
+</body>
+</html>
