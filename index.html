@@ -377,8 +377,8 @@ header .btn:hover { background: var(--accent); border-color: var(--accent); box-
   background-size: 260px 100%;
   animation: ed-slide 6s linear infinite;
 }
-@keyframes ed-ring { from { stroke-dashoffset: 377; } to { stroke-dashoffset: 0; } }
-@keyframes ed-pulse { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+@keyframes ed-ring { 0% { stroke-dashoffset: 100; } 100% { stroke-dashoffset: 0; } }
+@keyframes ed-pulse { 0% { stroke-dashoffset: 100; } 65% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -100; } }
 @keyframes ed-slide { from { background-position: 0 0; } to { background-position: -260px 0; } }
 
 .m-top {
@@ -401,15 +401,16 @@ header .btn:hover { background: var(--accent); border-color: var(--accent); box-
   font-size: 1rem;
   max-width: 54ch;
 }
-.ed-ring { stroke-dasharray: 377; animation: ed-ring 9s linear infinite; }
-.ed-pulse { stroke-dasharray: 1000; animation: ed-pulse 3.4s ease-in-out infinite; }
+.ed-ring { stroke-dasharray: 100; stroke-dashoffset: 100; animation: ed-ring 8s linear infinite; }
+.ed-pulse { stroke-dasharray: 100; stroke-dashoffset: 100; animation: ed-pulse 3.2s ease-in-out infinite; }
 .m-pulse { width: 100%; height: 74px; display: block; }
 
 @media (max-width: 700px) {
   .motion-sec { padding: 36px 0; }
-  .motion-box { padding: 26px 22px 20px; gap: 18px; }
-  .m-top svg { width: 92px; height: 92px; }
-  .m-pulse { height: 56px; }
+  .motion-box { padding: 24px 20px 20px; gap: 16px; }
+  .m-top { gap: 16px; }
+  .m-top svg { width: 88px; height: 88px; }
+  .m-pulse { height: 64px; }
 }
 
 /* ============ SPLIT / ENTRENAMIENTO ============ */
@@ -776,6 +777,7 @@ footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 6
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .ed-ring, .ed-pulse { stroke-dashoffset: 0; }
   html { scroll-behavior: auto; }
 }
 </style>
@@ -857,7 +859,7 @@ footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 6
       <div class="m-top">
         <svg width="116" height="116" viewBox="0 0 132 132" role="img" aria-label="Sesión privada de 60 minutos">
           <circle cx="66" cy="66" r="60" fill="none" stroke="rgba(212,181,106,.22)" stroke-width="8"/>
-          <circle class="ed-ring" cx="66" cy="66" r="60" fill="none" stroke="#d4b56a" stroke-width="8" stroke-linecap="round" transform="rotate(-90 66 66)"/>
+          <circle class="ed-ring" pathLength="100" cx="66" cy="66" r="60" fill="none" stroke="#d4b56a" stroke-width="8" stroke-linecap="round" transform="rotate(-90 66 66)"/>
           <text x="66" y="62" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, Arial, sans-serif" font-weight="800" font-style="italic" font-size="40" fill="#f4f4ef">60</text>
           <text x="66" y="84" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-weight="600" font-size="13" letter-spacing="2" fill="#d4b56a">MINUTOS</text>
         </svg>
@@ -866,8 +868,9 @@ footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 6
           <p>Sin esperas, sin ruido y sin compartir espacio: una hora entera dedicada al 100 % a tu entrenamiento.</p>
         </div>
       </div>
-      <svg class="m-pulse" viewBox="0 0 760 74" preserveAspectRatio="none" aria-hidden="true">
-        <path class="ed-pulse" d="M0 40 H210 L232 40 L248 12 L268 68 L286 6 L306 56 L320 40 H470 L488 24 L504 52 L518 40 H760" fill="none" stroke="#d4b56a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <svg class="m-pulse" viewBox="0 0 420 74" preserveAspectRatio="none" aria-hidden="true">
+        <path vector-effect="non-scaling-stroke" d="M0 40 H110 L128 40 L140 12 L156 68 L170 6 L186 56 L198 40 H260 L274 26 L286 52 L296 40 H420" fill="none" stroke="rgba(212,181,106,.2)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <path class="ed-pulse" pathLength="100" vector-effect="non-scaling-stroke" d="M0 40 H110 L128 40 L140 12 L156 68 L170 6 L186 56 L198 40 H260 L274 26 L286 52 L296 40 H420" fill="none" stroke="#d4b56a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
       </svg>
     </div>
   </div>
