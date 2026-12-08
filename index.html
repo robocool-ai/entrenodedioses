@@ -662,8 +662,32 @@ header .btn:hover { background: var(--accent); border-color: var(--accent); box-
 }
 
 /* ============ OPINIONES ============ */
+.reviews-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 24px;
+}
+.g-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--text);
+  font-size: .92rem;
+  font-weight: 500;
+  transition: border-color .15s ease;
+}
+.g-rating:hover { border-color: var(--accent); }
+.g-rating strong { font-weight: 700; }
+.g-rating span.g-count { color: var(--muted); }
 .reviews {
-  margin-top: 40px;
+  margin-top: 32px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
@@ -677,18 +701,21 @@ header .btn:hover { background: var(--accent); border-color: var(--accent); box-
   justify-content: space-between;
   gap: 16px;
 }
-.review p { font-size: .96rem; color: var(--text); }
+.review p { font-size: .95rem; color: var(--text); line-height: 1.55; }
 .review footer {
   padding: 0;
   border: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: .88rem;
+  gap: 10px;
+  font-size: .86rem;
   color: var(--muted);
 }
+.review .who { display: flex; flex-direction: column; gap: 2px; }
+.review .src { font-size: .78rem; color: var(--muted); }
 .review b { color: var(--text); font-weight: 600; }
-.stars { color: #b58f3d; letter-spacing: 2px; font-size: .9rem; }
+.stars { color: #b58f3d; letter-spacing: 2px; font-size: .9rem; white-space: nowrap; }
 
 @media (max-width: 860px) {
   .reviews {
@@ -1074,20 +1101,41 @@ footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 6
 <!-- ============ 6. OPINIONES ============ -->
 <section id="opiniones">
   <div class="wrap">
-    <div class="eyebrow">Opiniones</div>
-    <h2 style="margin-top:14px">Resultados reales, personas reales.</h2>
+    <div class="reviews-head">
+      <div>
+        <div class="eyebrow">Opiniones</div>
+        <h2 style="margin-top:14px">Resultados reales, personas reales.</h2>
+      </div>
+      <a class="g-rating" href="https://www.google.com/maps/place/?q=place_id:ChIJcc48_wCjpBIR3ubYJ3loiCA" target="_blank" rel="noopener">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <strong>5,0</strong>
+        <span class="g-count">39 reseñas en Google →</span>
+      </a>
+    </div>
     <div class="reviews">
       <article class="review">
         <p>«Llevo 8 meses entrenando con Zeus y los resultados hablan por sí solos. He ganado fuerza, perdido grasa y sobre todo me siento mejor que nunca. El trato es 100 % personalizado.»</p>
-        <footer><b>Tom</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+        <footer><div class="who"><b>Tom</b><span class="src">Cliente del estudio</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
       </article>
       <article class="review">
-        <p>«Nunca había entrenado en un sitio así. Privado, sin distracciones, con un plan hecho a medida. Desde que empecé aquí mi rendimiento deportivo ha mejorado muchísimo.»</p>
-        <footer><b>Filippo</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+        <p>«Uno de los mejores entrenadores personales en Cataluña después de haber probado varios. Desde que empecé con él hace 8 años no he vuelto a cambiar. Sabe como entrenar, hacerlo ameno y divertido, escuchar tus puntos débiles y fuertes, y verte resultados rápidamente y encima pasarlo bien. Un crack!»</p>
+        <footer><div class="who"><b>Carlos García</b><span class="src">Reseña en Google</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
       </article>
       <article class="review">
-        <p>«Después de probar muchos gimnasios, por fin encontré un lugar donde de verdad te escuchan. El seguimiento es constante y los resultados se notan desde el primer mes.»</p>
-        <footer><b>Miguel</b><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+        <p>«Llevo más de 6 años entrenando con Zeus y he visto una evolución increíble. Un trabajo personalizado sobre tus necesidades y preferencias. Muy profesional y preparado a la hora de trabajar y también muy divertido. Desde que entreno con Zeus la motivación ha cambiado a positivo, me la paso bien y he visto rápidamente cambios en mi cuerpo.»</p>
+        <footer><div class="who"><b>Maria Chirico</b><span class="src">Reseña en Google</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Tengo la suerte de entrenar con Zeus desde más de un año y no puedo estar más contento con los resultados. Desde el primer día, ha sido increíblemente profesional y motivador. Escucha mis objetivos y adapta el plan de entrenamiento acorde a mis necesidades, siempre asegurándose de que cada sesión sea desafiante pero alcanzable.»</p>
+        <footer><div class="who"><b>Filippo Scramoncin</b><span class="src">Reseña en Google</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Zeus es una persona altamente profesional, respetuosa, atenta y sumamente exigente. Cada entrenamiento está diseñado para mantenerme enfocada y avanzar sin poner en riesgo mi bienestar. Lo recomiendo 100 %.»</p>
+        <footer><div class="who"><b>Carolina Encarnación</b><span class="src">Reseña en Google</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
+      </article>
+      <article class="review">
+        <p>«Muy bueno! No solo entrenamiento por hacer sino que te enseña sobre lo que haces. Desde el principio te transmite una gran confianza y seguridad para seguir con tu entrenamiento. Por ahora llevo 7 meses y promete para mucho más, muy recomendable!»</p>
+        <footer><div class="who"><b>Pol A.</b><span class="src">Reseña en Google</span></div><span class="stars" aria-label="5 de 5 estrellas">★★★★★</span></footer>
       </article>
     </div>
   </div>
@@ -1113,7 +1161,7 @@ footer.site-footer summary { cursor: pointer; color: var(--text); font-weight: 6
 
       <p class="address">
         <strong style="color:#fff">Dirección:</strong> C/ de Balmes, 139, 1°2°, 08008 Barcelona ·
-        <a href="https://www.google.com/maps/search/Carrer+de+Balmes+139+Barcelona+08008" target="_blank" rel="noopener">Cómo llegar →</a>
+        <a href="https://www.google.com/maps/place/?q=place_id:ChIJcc48_wCjpBIR3ubYJ3loiCA" target="_blank" rel="noopener">Cómo llegar →</a>
       </p>
     </div>
 
